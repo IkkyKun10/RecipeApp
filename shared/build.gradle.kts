@@ -21,8 +21,8 @@ kotlin {
     jvmToolchain(11)
     androidLibrary {
         namespace = "org.riezki.shared"
-        compileSdk = 35
-        minSdk = 26
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
 
 //        withHostTestBuilder {
 //        }
@@ -76,6 +76,7 @@ kotlin {
                 implementation(compose.material3)
                 implementation(compose.ui)
                 implementation(compose.components.resources)
+                implementation(compose.components.uiToolingPreview)
 
                 implementation(libs.coil3)
                 implementation(libs.koin.core)

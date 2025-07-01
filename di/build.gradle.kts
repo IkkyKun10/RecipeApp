@@ -11,8 +11,8 @@ kotlin {
     jvmToolchain(11)
     androidLibrary {
         namespace = "org.riezki.di"
-        compileSdk = 35
-        minSdk = 26
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
 
 //        withHostTestBuilder {
 //        }
@@ -67,6 +67,9 @@ kotlin {
 
                 implementation(project(":feature:root"))
                 implementation(project(":shared"))
+                implementation(project(path = ":feature:root:home"))
+                implementation(project(path = ":feature:root:details"))
+                implementation(project(path = ":feature:root:saved"))
             }
         }
 

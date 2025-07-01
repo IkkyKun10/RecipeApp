@@ -13,8 +13,8 @@ kotlin {
     jvmToolchain(11)
     androidLibrary {
         namespace = "org.riezki.root"
-        compileSdk = 35
-        minSdk = 26
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
 
 //        withHostTestBuilder {
 //        }
@@ -67,6 +67,7 @@ kotlin {
                 implementation(compose.foundation)
                 implementation(compose.material3)
                 implementation(compose.ui)
+                implementation(libs.material.icons.core)
                 implementation(compose.components.resources)
 
                 implementation(libs.compose.navigation)
@@ -74,6 +75,12 @@ kotlin {
                 implementation(libs.koin.core)
                 implementation(libs.koin.compose)
                 implementation(libs.koin.compose.viewmodel)
+
+                implementation(project(":shared"))
+                implementation(project(":feature:root:joke"))
+                implementation(project(":feature:root:home"))
+                implementation(project(":feature:root:details"))
+                implementation(project(":feature:root:saved"))
             }
         }
 

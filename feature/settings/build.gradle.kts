@@ -16,8 +16,8 @@ kotlin {
     jvmToolchain(11)
     androidLibrary {
         namespace = "org.riezki.settings"
-        compileSdk = 35
-        minSdk = 26
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
 
 //        experimentalProperties["android.experimental.kmp.enableAndroidResources"] = true
 //        withHostTestBuilder {
@@ -72,6 +72,7 @@ kotlin {
                 implementation(compose.foundation)
                 implementation(compose.material3)
                 implementation(compose.ui)
+                implementation(libs.material.icons.core)
                 implementation(compose.components.resources)
             }
         }
