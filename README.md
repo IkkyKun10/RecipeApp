@@ -32,15 +32,16 @@
 
 ---
 
-## 📱 Screenshots
+## 📱 App Preview
 
-| Android | iOS |
+<div align="center">
+
+| Android — Home Feed (`HomeScreen`) | iOS — Recipe Details (`DetailsScreen`) |
 | :---: | :---: |
-| *Add Android screenshot here* | *Add iOS screenshot here* |
-| `<!-- ![Android Home](docs/screenshots/android_home.png) -->` | `<!-- ![iOS Home](docs/screenshots/ios_home.png) -->` |
+| <img src="docs/screenshots/android_home.jpg" alt="Android Home Screen" width="320" /> | <img src="docs/screenshots/ios_details.jpg" alt="iOS Details Screen" width="320" /> |
+| *2-column staggered grid with category labels, prep time chips, & bottom navigation bar* | *Hero recipe view with favorite toggle, prep time chip, & expandable ingredient/instruction cards* |
 
-> [!TIP]
-> Replace the placeholders above with actual screenshots (e.g., inside a `docs/screenshots/` folder) to showcase the UI on both platforms.
+</div>
 
 ---
 
